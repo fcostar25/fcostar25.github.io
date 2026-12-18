@@ -4,9 +4,9 @@
 
 | # | Proyecto | Tecnologías | Estado | Repositorio |
 |---|---|---|---|---|
-| 01 | AppLenguajes: CRUD en Android | Java, Android Studio, SQLite | Completado | [Ver repo](https://github.com/fcostar25/REPO-ANDROID) |
-| 02 | Proyecto 5: Plataformero | Unity, C# | Completado | [Ver repo](https://github.com/fcostar25/REPO-PROYECTO-5) |
-| 03 | Proyecto 6: Juego de manejo | Unity 6, C# | Completado | [Ver repo](https://github.com/fcostar25/REPO-PROYECTO-6) |
-| 04 | Juego 2D de fantasía oscura (grupal) | Unity 2D, C# | Completado | [Ver repo](https://github.com/fcostar25/REPO-JUEGO-2D) |
+| 01 | App CRUD | Java, Android Studio, SQLite | Completado | [Ver repo](https://github.com/FerCosta25/5-Nov-Proyecto4-Lenguajes) |
+| 03 | Juego de manejo | Unity 6, C# | Completado | [Ver repo](https://github.com/fcostar25/8-Dic-Proyecto6-Lenguajes) |
+| 04 | Juego 2D (grupal) | Unity 2D, C# | Completado | [Ver repo](https://github.com/fcostar25/Juego-Lenguajes) |
+| 05 | Web UEES | Web | Completado | [Ver repo](https://github.com/sandbox-lab-david/proyecto-integrador) |
 
 [← Volver al portafolio](../)

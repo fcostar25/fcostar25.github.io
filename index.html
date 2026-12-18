@@ -7,35 +7,37 @@
 <style>
   :root{--navy:#0b2545;--navy2:#13315c;--accent:#3e7cb1;--bg:#ffffff;--soft:#f3f6fa;--text:#1b2430;--muted:#5b6675;--line:#dde4ee}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  body{background:linear-gradient(180deg,#dbe7f5 0%,#edf3fb 30%,#dce8f6 60%,#c3d7ee 85%,#9fc1e6 100%);min-height:100vh;color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
   .wrap{max-width:980px;margin:0 auto;padding:0 20px}
-  .top{position:sticky;top:0;background:var(--navy);z-index:10}
+  .top{position:sticky;top:0;background:linear-gradient(90deg,#071a33 0%,#0b2545 50%,#13315c 100%);z-index:10;box-shadow:0 2px 12px rgba(11,37,69,.25)}
   .top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;gap:10px}
   .brand{color:#fff;font-weight:700;letter-spacing:.5px;text-decoration:none}
   .top nav{display:flex;gap:18px;flex-wrap:wrap}
   .top nav a{color:#c9d6e8;text-decoration:none;font-size:.92rem}
   .top nav a:hover{color:#fff}
-  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:90px 0 80px}
+  .hero{color:#fff;padding:100px 0 160px;position:relative}
+  .hero::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(135deg,#071a33 0%,#0b2545 35%,#1d4e89 75%,#3e7cb1 100%);-webkit-mask-image:linear-gradient(180deg,#000 0%,#000 55%,rgba(0,0,0,.6) 75%,transparent 100%);mask-image:linear-gradient(180deg,#000 0%,#000 55%,rgba(0,0,0,.6) 75%,transparent 100%)}
+  .hero .wrap{position:relative;z-index:1}
   .hero h1{font-size:2.8rem;line-height:1.1}
   .hero .role{color:#9fc1e6;font-size:1.1rem;margin-top:10px}
   .hero p{color:#d6e2f0;margin-top:18px;max-width:640px}
   .cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
   .btn{display:inline-block;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:.93rem;font-weight:600}
-  .btn.light{background:#fff;color:var(--navy)}
+  .btn.light{background:linear-gradient(180deg,#ffffff 0%,#e4ecf6 100%);color:var(--navy);box-shadow:0 4px 14px rgba(0,0,0,.18)}
   .btn.ghost{border:1px solid #9fc1e6;color:#fff}
   .btn.small{padding:7px 14px;font-size:.85rem;border:1px solid var(--navy);color:var(--navy)}
-  .btn.small:hover{background:var(--navy);color:#fff}
+  .btn.small:hover{background:linear-gradient(135deg,#0b2545 0%,#3e7cb1 100%);color:#fff;border-color:transparent}
   section{padding:64px 0}
-  section.alt{background:var(--soft)}
-  h2{font-size:1.6rem;color:var(--navy);margin-bottom:8px}
-  .bar{width:48px;height:4px;background:var(--accent);border-radius:2px;margin-bottom:28px}
+  section.alt{background:transparent}
+  h2{font-size:1.6rem;margin-bottom:8px;background:linear-gradient(90deg,#0b2545 0%,#3e7cb1 100%);-webkit-background-clip:text;background-clip:text;color:transparent;display:inline-block}
+  .bar{width:64px;height:4px;background:linear-gradient(90deg,#0b2545 0%,#3e7cb1 60%,#9fc1e6 100%);border-radius:2px;margin-bottom:28px}
   .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
   .about p{color:var(--muted)}
-  .box{background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:20px}
+  .box{background:linear-gradient(160deg,#ffffff 0%,#f1f6fc 100%);border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:20px}
   .box h3{color:var(--navy);font-size:1.05rem;margin-bottom:6px}
   .box p{color:var(--muted);font-size:.95rem}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
-  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,.05)}
+  .card{background:linear-gradient(180deg,#ffffff 0%,#f4f8fd 100%);border-top:4px solid #3e7cb1;border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,.05)}
   .card h3{color:var(--navy);font-size:1.1rem}
   .card p{color:var(--muted);font-size:.95rem;flex:1}
   .tag{display:inline-block;font-size:.74rem;color:var(--navy);background:#e4ecf6;border-radius:999px;padding:3px 10px;margin:0 6px 4px 0}
@@ -46,15 +48,40 @@
   .skills{display:flex;flex-wrap:wrap;gap:10px}
   .skills span{background:#fff;border:1px solid var(--line);color:var(--navy);padding:7px 14px;border-radius:8px;font-size:.9rem}
   .contact{display:flex;gap:14px;flex-wrap:wrap}
-  footer{background:var(--navy);color:#9fb3cc;padding:26px 0;font-size:.88rem;text-align:center}
-  @media (max-width:600px){.hero h1{font-size:2.1rem}.hero{padding:60px 0}}
+  footer{background:linear-gradient(90deg,#071a33 0%,#0b2545 50%,#1d4e89 100%);color:#9fb3cc;padding:26px 0;font-size:.88rem;text-align:center}
+  @media (max-width:600px){.hero h1{font-size:2.1rem}.hero{padding:60px 0 120px}}
+  .hero-flex{display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap}
+  .hero-text{flex:1;min-width:280px}
+  .photo{width:220px;height:220px;border-radius:50%;padding:5px;background:linear-gradient(135deg,#ffffff 0%,#9fc1e6 50%,#3e7cb1 100%);box-shadow:0 10px 30px rgba(0,0,0,.3);flex-shrink:0}
+  .photo img,.photo .initials{width:100%;height:100%;border-radius:50% !important;clip-path:circle(50%);object-fit:cover;object-position:center;display:block;background:linear-gradient(135deg,#0b2545 0%,#1d4e89 100%)}
+  .photo .initials{display:none;align-items:center;justify-content:center;color:#fff;font-size:3.4rem;font-weight:700}
+  @media (max-width:600px){.photo{width:160px;height:160px;margin:0 auto}}
+  .bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+  .bgfx span{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform}
+  .bgfx .b1{width:620px;height:620px;background:#3e7cb1;opacity:.45;top:-10%;right:-12%}
+  .bgfx .b2{width:540px;height:540px;background:#1d4e89;opacity:.35;top:45%;left:-15%}
+  .bgfx .b3{width:480px;height:480px;background:#9fc1e6;opacity:.6;top:80%;right:5%}
+  .bgfx .b4{width:400px;height:400px;background:#0b2545;opacity:.22;top:20%;left:35%}
+  .skills span{box-shadow:0 2px 6px rgba(11,37,69,.06)}
+  .job{background:rgba(255,255,255,.7);border-radius:0 10px 10px 0;padding:14px 20px}
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+  .period{margin-top:44px}
+  .period:first-of-type{margin-top:0}
+  .period-title{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#fff;background:linear-gradient(90deg,#0b2545 0%,#3e7cb1 100%);padding:6px 14px;border-radius:999px;margin-bottom:18px}
+  .subject{margin-bottom:30px}
+  .subject h3.sub{font-size:1.2rem;color:var(--navy);margin-bottom:14px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+  .subject h3.sub a{font-size:.82rem;font-weight:600;color:#3e7cb1;text-decoration:none;border:1px solid #9fc1e6;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.6)}
+  .subject h3.sub a:hover{background:#fff}
 </style>
 </head>
 <body>
+<div class="bgfx" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span><span class="b4"></span></div>
 
 <div class="top">
   <div class="wrap">
-    <a class="brand" href="#">FERNANDO COSTA</a>
+    <a class="brand" href="#">FC</a>
     <nav>
       <a href="#sobre-mi">Sobre mí</a>
       <a href="#experiencia">Experiencia</a>
@@ -66,31 +93,33 @@
 </div>
 
 <div class="hero">
-  <div class="wrap">
+  <div class="wrap hero-flex">
+  <div class="hero-text">
     <h1>Fernando Costa</h1>
     <div class="role">Estudiante de Ingeniería en Computación · UEES</div>
-    <p>Desarrollo software, automatizo procesos y trabajo con datos. Me interesa unir la tecnología con las finanzas para construir soluciones con impacto en el negocio.</p>
+    <p>Desarrollo de software, automatización de procesos y trabajo con datos. Me interesa unir la tecnología con las finanzas para construir soluciones con impacto al negocio.</p>
     <div class="cta">
-      <a class="btn light" href="2026-2%20-%20Lenguajes%20de%20Programaci%C3%B3n/">Lenguajes de Programación</a>
-      <a class="btn ghost" href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/fernandocosta25/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
+  </div>
+  <div class="photo"><img src="foto-perfil.png" alt="Foto de Fernando Costa" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="initials">FC</div></div>
   </div>
 </div>
 
 <section id="sobre-mi">
   <div class="wrap">
-    <h2>Sobre mí</h2>
+    <div class="reveal"><h2>Sobre mí</h2></div>
     <div class="bar"></div>
     <div class="about">
-      <div class="box">
+      <div class="box reveal">
         <h3>Ingeniería y desarrollo</h3>
         <p>Estudio Ingeniería en Computación en la Universidad Espíritu Santo. He trabajado con Java, C#, Python y SQL, desarrollando aplicaciones móviles, videojuegos y prototipos de interfaces para sistemas empresariales.</p>
       </div>
-      <div class="box">
+      <div class="box reveal">
         <h3>Interés por las finanzas</h3>
         <p>Me apasionan las finanzas y me estoy formando activamente en esa área. Mi objetivo es complementar mi perfil técnico con conocimientos financieros para aportar en análisis de datos y tecnología aplicada al negocio.</p>
       </div>
-      <div class="box">
+      <div class="box reveal">
         <h3>Datos y automatización</h3>
         <p>Me interesa el análisis de datos y la automatización de procesos: extraer información, asegurar su calidad y convertirla en herramientas útiles para la toma de decisiones.</p>
       </div>
@@ -100,15 +129,15 @@
 
 <section id="experiencia" class="alt">
   <div class="wrap">
-    <h2>Experiencia</h2>
+    <div class="reveal"><h2>Experiencia</h2></div>
     <div class="bar"></div>
-    <div class="job">
-      <h3>Pasante · Área de Marketing</h3>
+    <div class="job reveal">
+      <h3>Pasante · Marketing, Facturación y Presupuesto</h3>
       <div class="where">Banco Guayaquil · 2026 – actualidad</div>
-      <p>Extracción de bases de datos, automatización de procesos, control de calidad de datos y configuración de encuestas y flujos en Qualtrics. Apoyo en soluciones con Power Apps integradas al ERP.</p>
+      <p>Generación de dashboards y desarrollo de aplicativos para el área. Mejora de una aplicación existente en Power Apps para agilizar el flujo de gestión de facturas. Objetivo a largo plazo: automatizar el proceso de asignación de cuentas en facturación.</p>
     </div>
-    <div class="job">
-      <h3>Pasante</h3>
+    <div class="job reveal">
+      <h3>Pasante · QA</h3>
       <div class="where">Agrosoft · 1 año</div>
       <p>Prototipado de interfaces de usuario y revisión de flujos funcionales del sistema ERP XASS 4.0.</p>
     </div>
@@ -117,47 +146,86 @@
 
 <section id="proyectos">
   <div class="wrap">
-    <h2>Proyectos</h2>
+    <div class="reveal"><h2>Proyectos</h2></div>
     <div class="bar"></div>
-    <div class="grid">
 
-      <div class="card">
+    <div class="period">
+      <span class="period-title reveal">2026 · Ordinario 2</span>
+    <div class="subject">
+      <h3 class="sub reveal">Lenguajes de Programación <a href="2026-2%20-%20Lenguajes%20de%20Programaci%C3%B3n/">Ver materia</a></h3>
+      <div class="grid">
+      <div class="card reveal">
+        <div><span class="tag">Web</span></div>
+        <h3>Web UEES</h3>
+        <p>Sitio web desarrollado para la UEES.</p>
+        <div><a class="btn small" href="https://github.com/sandbox-lab-david/proyecto-integrador" target="_blank" rel="noopener">Repositorio</a></div>
+      </div>
+      <div class="card reveal">
         <div><span class="tag">Android</span><span class="tag">Java</span><span class="tag">SQLite</span></div>
-        <h3>AppLenguajes: CRUD en Android</h3>
-        <p>Aplicación Android que permite crear, consultar, actualizar y eliminar registros de personas (nombre, apellido, correo y cédula). Interfaz con Views y XML, persistencia local con SQLite.</p>
-        <div><a class="btn small" href="#">Repositorio</a></div>
+        <h3>App CRUD</h3>
+        <p>App Android para gestionar registros con SQLite.</p>
+        <div><a class="btn small" href="https://github.com/FerCosta25/5-Nov-Proyecto4-Lenguajes" target="_blank" rel="noopener">Repositorio</a></div>
       </div>
-
-      <div class="card">
-        <div><span class="tag">Unity</span><span class="tag">C#</span></div>
-        <h3>Proyecto 5: Plataformero</h3>
-        <p>Juego de plataformas construido desde cero en Unity, con control de versiones por cada avance y build final.</p>
-        <div><a class="btn small" href="#">Repositorio</a></div>
-      </div>
-
-      <div class="card">
+      <div class="card reveal">
         <div><span class="tag">Unity 6</span><span class="tag">C#</span></div>
-        <h3>Proyecto 6: Juego de manejo</h3>
-        <p>Prototipo de conducción en Unity 6: control del vehículo, cámara que sigue al jugador y obstáculos en la pista.</p>
-        <div><a class="btn small" href="#">Repositorio</a></div>
+        <h3>Juego de manejo</h3>
+        <p>Prototipo de conducción en Unity 6.</p>
+        <div><a class="btn small" href="https://github.com/fcostar25/8-Dic-Proyecto6-Lenguajes" target="_blank" rel="noopener">Repositorio</a></div>
       </div>
-
-      <div class="card">
-        <div><span class="tag">Unity 2D</span><span class="tag">Trabajo en equipo</span></div>
-        <h3>Juego 2D de fantasía oscura</h3>
-        <p>Proyecto grupal de tres niveles con parkour y un jefe final por nivel. Desarrollé el nivel 3: un escenario de lava protagonizado por un nigromante que ataca con magia.</p>
-        <div><a class="btn small" href="#">Repositorio</a></div>
+      <div class="card reveal">
+        <div><span class="tag">Unity 2D</span><span class="tag">Grupal</span></div>
+        <h3>Juego 2D</h3>
+        <p>Juego de fantasía oscura. Mi nivel: lava y jefe final.</p>
+        <div><a class="btn small" href="https://github.com/fcostar25/Juego-Lenguajes" target="_blank" rel="noopener">Repositorio</a></div>
       </div>
+      </div>
+    </div>
+    <div class="subject">
+      <h3 class="sub reveal">Sistemas Operativos <a href="2026-2%20-%20Sistemas%20Operativos/">Ver materia</a></h3>
+      <div class="grid">
+      <div class="card reveal">
+        <div><span class="tag">Python</span><span class="tag">Threading</span></div>
+        <h3>Biblioteca Digital</h3>
+        <p>Simulación de préstamos con hilos, mutex y sincronización.</p>
+        <div><a class="btn small" href="https://github.com/fcostar25/Biblioteca-Digital-SO" target="_blank" rel="noopener">Repositorio</a></div>
+      </div>
+      </div>
+    </div>
+    <div class="subject">
+      <h3 class="sub reveal">Bases de Datos <a href="2026-2%20-%20Bases%20de%20Datos/">Ver materia</a></h3>
+      <div class="grid">
+      <div class="card reveal">
+        <div><span class="tag">PostgreSQL</span><span class="tag">Python</span><span class="tag">Grupal</span></div>
+        <h3>Data Warehouse Neighbor</h3>
+        <p>Data warehouse con modelo estrella y dimensiones lentas.</p>
+        <div><a class="btn small" href="https://github.com/jorgemed06/neighbor-dw" target="_blank" rel="noopener">Repositorio</a></div>
+      </div>
+      </div>
+    </div>
+    </div>
 
+    <div class="period">
+      <span class="period-title reveal">2026 · Ordinario 1</span>
+    <div class="subject">
+      <h3 class="sub reveal">Programación Orientada a Objetos <a href="2026-1%20-%20Programaci%C3%B3n%20Orientada%20a%20Objetos/">Ver materia</a></h3>
+      <div class="grid">
+      <div class="card reveal">
+        <div><span class="tag">Java</span><span class="tag">UML</span><span class="tag">Grupal</span></div>
+        <h3>Simulador de granja</h3>
+        <p>Juego estilo FarmVille en Java con diseño UML y SOLID.</p>
+        <div><a class="btn small" href="https://github.com/FerCosta25/ProyectoAppPOO" target="_blank" rel="noopener">Repositorio</a></div>
+      </div>
+      </div>
+    </div>
     </div>
   </div>
 </section>
 
 <section id="habilidades" class="alt">
   <div class="wrap">
-    <h2>Habilidades</h2>
+    <div class="reveal"><h2>Habilidades</h2></div>
     <div class="bar"></div>
-    <div class="skills">
+    <div class="skills reveal">
       <span>Java</span><span>C#</span><span>Python</span><span>SQL</span><span>Android Studio</span><span>SQLite</span><span>Unity</span><span>Git y GitHub</span><span>Power Apps</span><span>Qualtrics</span><span>Excel</span><span>Sistemas ERP</span><span>Prototipado de UI</span><span>Español e inglés</span>
     </div>
   </div>
@@ -165,11 +233,11 @@
 
 <section id="contacto">
   <div class="wrap">
-    <h2>Contacto</h2>
+    <div class="reveal"><h2>Contacto</h2></div>
     <div class="bar"></div>
     <div class="contact">
       <a class="btn small" href="mailto:fcosta@uees.edu.ec">fcosta@uees.edu.ec</a>
-      <a class="btn small" href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn small" href="https://www.linkedin.com/in/fernandocosta25/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn small" href="https://github.com/fcostar25" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
@@ -177,5 +245,28 @@
 
 <footer>© 2026 Fernando Costa · Guayaquil, Ecuador</footer>
 
+<script>
+(function(){var els=document.querySelectorAll('.reveal');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.15});
+els.forEach(function(e,i){e.style.transitionDelay=(i%3)*0.12+'s';io.observe(e)});})();
+</script>
+<script>
+(function(){
+var b=document.querySelectorAll('.bgfx span'),r=document.body,t=false;
+var top=[219,231,245],mid=[184,208,236],end=[159,193,230];
+function mix(a,c,k){return a.map(function(v,i){return Math.round(v+(c[i]-v)*k)})}
+function f(){var y=window.scrollY,max=Math.max(1,document.documentElement.scrollHeight-innerHeight),p=y/max;
+var c=p<.5?mix(top,mid,p*2):mix(mid,end,(p-.5)*2);
+r.style.background='linear-gradient(180deg,rgb('+c+') 0%,rgb('+mix(c,[237,243,251],.6)+') 50%,rgb('+c+') 100%)';
+r.style.backgroundAttachment='fixed';
+b[0].style.transform='translate('+(-y*.15)+'px,'+(y*.35)+'px) scale('+(1+p*.4)+')';
+b[1].style.transform='translate('+(y*.25)+'px,'+(-y*.2)+'px)';
+b[2].style.transform='translate('+(-y*.2)+'px,'+(-y*.45)+'px) scale('+(1.3-p*.4)+')';
+b[3].style.transform='translate('+(Math.sin(y/300)*120)+'px,'+(y*.1)+'px)';
+t=false}
+addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(f)}},{passive:true});f();
+})();
+</script>
 </body>
 </html>
