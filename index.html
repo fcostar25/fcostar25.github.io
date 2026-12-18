@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernando Costa | Portafolio</title>
+<style>
+  :root{--navy:#0b2545;--navy2:#13315c;--accent:#3e7cb1;--bg:#ffffff;--soft:#f3f6fa;--text:#1b2430;--muted:#5b6675;--line:#dde4ee}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+  .wrap{max-width:980px;margin:0 auto;padding:0 20px}
+  .top{position:sticky;top:0;background:var(--navy);z-index:10}
+  .top .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;gap:10px}
+  .brand{color:#fff;font-weight:700;letter-spacing:.5px;text-decoration:none}
+  .top nav{display:flex;gap:18px;flex-wrap:wrap}
+  .top nav a{color:#c9d6e8;text-decoration:none;font-size:.92rem}
+  .top nav a:hover{color:#fff}
+  .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:90px 0 80px}
+  .hero h1{font-size:2.8rem;line-height:1.1}
+  .hero .role{color:#9fc1e6;font-size:1.1rem;margin-top:10px}
+  .hero p{color:#d6e2f0;margin-top:18px;max-width:640px}
+  .cta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;padding:10px 18px;border-radius:8px;font-size:.93rem;font-weight:600}
+  .btn.light{background:#fff;color:var(--navy)}
+  .btn.ghost{border:1px solid #9fc1e6;color:#fff}
+  .btn.small{padding:7px 14px;font-size:.85rem;border:1px solid var(--navy);color:var(--navy)}
+  .btn.small:hover{background:var(--navy);color:#fff}
+  section{padding:64px 0}
+  section.alt{background:var(--soft)}
+  h2{font-size:1.6rem;color:var(--navy);margin-bottom:8px}
+  .bar{width:48px;height:4px;background:var(--accent);border-radius:2px;margin-bottom:28px}
+  .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+  .about p{color:var(--muted)}
+  .box{background:#fff;border:1px solid var(--line);border-left:4px solid var(--navy);border-radius:10px;padding:20px}
+  .box h3{color:var(--navy);font-size:1.05rem;margin-bottom:6px}
+  .box p{color:var(--muted);font-size:.95rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:20px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:10px;box-shadow:0 2px 8px rgba(11,37,69,.05)}
+  .card h3{color:var(--navy);font-size:1.1rem}
+  .card p{color:var(--muted);font-size:.95rem;flex:1}
+  .tag{display:inline-block;font-size:.74rem;color:var(--navy);background:#e4ecf6;border-radius:999px;padding:3px 10px;margin:0 6px 4px 0}
+  .job{border-left:3px solid var(--accent);padding:4px 0 4px 20px;margin-bottom:28px}
+  .job h3{color:var(--navy);font-size:1.1rem}
+  .job .where{color:var(--accent);font-weight:600;font-size:.95rem}
+  .job p{color:var(--muted);margin-top:6px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skills span{background:#fff;border:1px solid var(--line);color:var(--navy);padding:7px 14px;border-radius:8px;font-size:.9rem}
+  .contact{display:flex;gap:14px;flex-wrap:wrap}
+  footer{background:var(--navy);color:#9fb3cc;padding:26px 0;font-size:.88rem;text-align:center}
+  @media (max-width:600px){.hero h1{font-size:2.1rem}.hero{padding:60px 0}}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="#">FERNANDO COSTA</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Fernando Costa</h1>
+    <div class="role">Estudiante de Ingeniería en Computación · UEES</div>
+    <p>Desarrollo software, automatizo procesos y trabajo con datos. Me interesa unir la tecnología con las finanzas para construir soluciones con impacto en el negocio.</p>
+    <div class="cta">
+      <a class="btn light" href="2026-2%20-%20Lenguajes%20de%20Programaci%C3%B3n/">Lenguajes de Programación</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</div>
+
+<section id="sobre-mi">
+  <div class="wrap">
+    <h2>Sobre mí</h2>
+    <div class="bar"></div>
+    <div class="about">
+      <div class="box">
+        <h3>Ingeniería y desarrollo</h3>
+        <p>Estudio Ingeniería en Computación en la Universidad Espíritu Santo. He trabajado con Java, C#, Python y SQL, desarrollando aplicaciones móviles, videojuegos y prototipos de interfaces para sistemas empresariales.</p>
+      </div>
+      <div class="box">
+        <h3>Interés por las finanzas</h3>
+        <p>Me apasionan las finanzas y me estoy formando activamente en esa área. Mi objetivo es complementar mi perfil técnico con conocimientos financieros para aportar en análisis de datos y tecnología aplicada al negocio.</p>
+      </div>
+      <div class="box">
+        <h3>Datos y automatización</h3>
+        <p>Me interesa el análisis de datos y la automatización de procesos: extraer información, asegurar su calidad y convertirla en herramientas útiles para la toma de decisiones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia" class="alt">
+  <div class="wrap">
+    <h2>Experiencia</h2>
+    <div class="bar"></div>
+    <div class="job">
+      <h3>Pasante · Área de Marketing</h3>
+      <div class="where">Banco Guayaquil · 2026 – actualidad</div>
+      <p>Extracción de bases de datos, automatización de procesos, control de calidad de datos y configuración de encuestas y flujos en Qualtrics. Apoyo en soluciones con Power Apps integradas al ERP.</p>
+    </div>
+    <div class="job">
+      <h3>Pasante</h3>
+      <div class="where">Agrosoft · 1 año</div>
+      <p>Prototipado de interfaces de usuario y revisión de flujos funcionales del sistema ERP XASS 4.0.</p>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="wrap">
+    <h2>Proyectos</h2>
+    <div class="bar"></div>
+    <div class="grid">
+
+      <div class="card">
+        <div><span class="tag">Android</span><span class="tag">Java</span><span class="tag">SQLite</span></div>
+        <h3>AppLenguajes: CRUD en Android</h3>
+        <p>Aplicación Android que permite crear, consultar, actualizar y eliminar registros de personas (nombre, apellido, correo y cédula). Interfaz con Views y XML, persistencia local con SQLite.</p>
+        <div><a class="btn small" href="#">Repositorio</a></div>
+      </div>
+
+      <div class="card">
+        <div><span class="tag">Unity</span><span class="tag">C#</span></div>
+        <h3>Proyecto 5: Plataformero</h3>
+        <p>Juego de plataformas construido desde cero en Unity, con control de versiones por cada avance y build final.</p>
+        <div><a class="btn small" href="#">Repositorio</a></div>
+      </div>
+
+      <div class="card">
+        <div><span class="tag">Unity 6</span><span class="tag">C#</span></div>
+        <h3>Proyecto 6: Juego de manejo</h3>
+        <p>Prototipo de conducción en Unity 6: control del vehículo, cámara que sigue al jugador y obstáculos en la pista.</p>
+        <div><a class="btn small" href="#">Repositorio</a></div>
+      </div>
+
+      <div class="card">
+        <div><span class="tag">Unity 2D</span><span class="tag">Trabajo en equipo</span></div>
+        <h3>Juego 2D de fantasía oscura</h3>
+        <p>Proyecto grupal de tres niveles con parkour y un jefe final por nivel. Desarrollé el nivel 3: un escenario de lava protagonizado por un nigromante que ataca con magia.</p>
+        <div><a class="btn small" href="#">Repositorio</a></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="habilidades" class="alt">
+  <div class="wrap">
+    <h2>Habilidades</h2>
+    <div class="bar"></div>
+    <div class="skills">
+      <span>Java</span><span>C#</span><span>Python</span><span>SQL</span><span>Android Studio</span><span>SQLite</span><span>Unity</span><span>Git y GitHub</span><span>Power Apps</span><span>Qualtrics</span><span>Excel</span><span>Sistemas ERP</span><span>Prototipado de UI</span><span>Español e inglés</span>
+    </div>
+  </div>
+</section>
+
+<section id="contacto">
+  <div class="wrap">
+    <h2>Contacto</h2>
+    <div class="bar"></div>
+    <div class="contact">
+      <a class="btn small" href="mailto:fcosta@uees.edu.ec">fcosta@uees.edu.ec</a>
+      <a class="btn small" href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn small" href="https://github.com/fcostar25" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Fernando Costa · Guayaquil, Ecuador</footer>
+
+</body>
+</html>
